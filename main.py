@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write the entry text to entry.txt.
 
-Entry for make.fun's "One-Line Language Roast": Concrete and verifiably true absurdity: the roast names the exact JS behaviour and the industry's shrug, which lands harder than the worn Java-verbosity joke.
+Entry for make.fun's "One-Line Language Roast": a concrete, verifiably
+true JavaScript absurdity - [] + {} really is '[object Object]' - and
+the industry's shrug is the second half of the joke.
 Deterministic: a fixed text, no network, no randomness, no clock.
 """
 import os
